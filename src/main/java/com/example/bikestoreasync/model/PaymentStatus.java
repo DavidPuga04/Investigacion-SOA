@@ -1,4 +1,7 @@
 package com.example.bikestoreasync.model;
 
-public class PaymentStatus {
+public enum PaymentStatus {
+    PENDING,
+    PAID,
+    FAILED
 }
